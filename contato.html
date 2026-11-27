@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nykson Aniceto Andrade | Contato</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/contato.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="index.html" class="logo">Nykson Aniceto Andrade<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-list">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="nav-list">
+        <li><a href="index.html" class="nav-link">Início</a></li>
+        <li><a href="tecnologias.html" class="nav-link">Tecnologias</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="contato.html" class="nav-link active">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h1>Contato</h1>
+      <div class="contato-wrapper">
+        <form id="contato-form" class="form" novalidate>
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+            <span class="error-msg" id="erro-nome"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+            <span class="error-msg" id="erro-email"></span>
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Escreva sua mensagem..."></textarea>
+            <span class="error-msg" id="erro-mensagem"></span>
+          </div>
+          <button type="submit" class="btn">Enviar mensagem</button>
+          <p id="form-status" class="status-msg" aria-live="polite"></p>
+        </form>
+
+        <div class="contato-links">
+          <h2>Links diretos</h2>
+          <ul>
+            <li><a href="mailto:seuemail@exemplo.com">E-mail: nyksonandrade38@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/nykson-andrade-45846b445/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/Nykson38" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Nykson Aniceto Andrade. Todos os direitos reservados.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
