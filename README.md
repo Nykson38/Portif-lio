@@ -3,7 +3,7 @@
 Site de portfólio pessoal desenvolvido para apresentar meu perfil, tecnologias, habilidades e canais de contato, com foco em responsividade, HTML semântico e acessibilidade.
 
 ## 🔗 Acesse o projeto
-[Clique aqui para ver o site online](COLE-O-LINK-DO-SITE-AQUI)
+[Clique aqui para ver o site online](https://nykson38.github.io/Portif-lio/)
 
 ## 📂 Estrutura do site
 - **Início (`index.html`):** Apresentação pessoal e foto de perfil.
