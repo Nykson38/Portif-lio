@@ -15,7 +15,6 @@ Site de portfólio pessoal desenvolvido para apresentar meu perfil, tecnologias,
 - **HTML5** (estrutura semântica)
 - **CSS3** (layout responsivo, Flexbox, Grid e estilos modularizados por página)
 - **JavaScript** (menu hambúrguer no mobile e validação de formulário)
-- **Devicon** (ícones das tecnologias — licença MIT)
 
 ## 👤 Autor
 **Nykson Aniceto Andrade**  
